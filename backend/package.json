@@ -2,7 +2,7 @@
   "name": "ghorerbazar-backend",
   "private": true,
   "scripts": {
-    "start:dev": "nest start --watch",
-    "build": "nest build"
+    "start:dev": "node init && nest start --watch",
+    "build": "node init && nest build"
   }
 }
